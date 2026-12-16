@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIM/CIM 학회 동향 → 스타트업 경쟁 지형 (2026-12-17)</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1d1d1f;--sub:#5f6368;--line:#e3e3e0;--accent:#2f5bd3;--accent-soft:#e9effc;--warn:#b54708;--warn-soft:#fef3e7;--ok:#127a3e;--ok-soft:#e8f5ee;--gray-soft:#f0f0ee}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:15px}
+header{background:#1d2433;color:#fff;padding:32px 24px 24px}
+header h1{margin:0 0 8px;font-size:26px;letter-spacing:-.3px}
+header p{margin:2px 0;color:#c8cdd8;font-size:14px}
+nav{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line);padding:8px 24px;display:flex;gap:6px;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-size:13.5px;padding:6px 12px;border-radius:999px;background:var(--gray-soft)}
+nav a:hover{background:var(--accent-soft);color:var(--accent)}
+main{max-width:1280px;margin:0 auto;padding:24px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin-bottom:22px}
+h2{margin:0 0 14px;font-size:20px}
+h3{margin:22px 0 8px;font-size:16.5px}
+.src{font-size:12.5px;color:var(--sub);margin:0 0 10px}
+.src a{color:var(--sub)}
+ul{padding-left:20px;margin:8px 0}
+li{margin:4px 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:18px}
+.kpi{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#fbfbfa}
+.kpi b{display:block;font-size:22px}
+.kpi span{color:var(--sub);font-size:13px}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#f3f4f6;position:sticky;top:0;font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#fafbff}
+td.num{white-space:nowrap}
+.tag{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:999px;margin:1px 2px 1px 0;white-space:nowrap}
+.d{background:var(--accent-soft);color:var(--accent)}
+.a{background:var(--warn-soft);color:var(--warn)}
+.h{background:#f3e8ff;color:#6b21a8}
+.n{background:var(--ok-soft);color:var(--ok)}
+.x{background:#fde8e8;color:#b42318}
+.muted{color:var(--sub)}
+.filter{margin:6px 0 10px;width:100%;max-width:360px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;font-size:14px}
+.note{background:var(--warn-soft);border-left:3px solid var(--warn);padding:10px 14px;border-radius:6px;font-size:13.5px;margin-top:12px}
+footer{text-align:center;color:var(--sub);font-size:12.5px;padding:10px 0 40px}
+@media print{nav,.filter{display:none}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+<h1>PIM/CIM 학회 동향 → 스타트업 경쟁 지형</h1>
+<p>범위: ISSCC 2025·2026, VLSI Symposium 2025(교토)·2026(호놀룰루). 디지털 CIM, 아날로그 CIM, DRAM-PIM, 근접 메모리 연산(near-memory) 포함</p>
+<p>목적: 경쟁사·시장 파악. 학회에서 풀려던 문제와 그 문제를 겨냥하는 스타트업을 연결 · 출처 확인일 2026-12-17</p>
+</header>
+<nav>
+<a href="#summary">핵심 요약</a><a href="#map">문제 ↔ 스타트업</a><a href="#isscc25">ISSCC 2025</a><a href="#isscc26">ISSCC 2026</a><a href="#vlsi25">VLSI 2025</a><a href="#vlsi26">VLSI 2026</a><a href="#startups">스타트업</a><a href="#china">중국</a><a href="#adj">인접 영역</a><a href="#insight">시사점</a><a href="#limits">한계</a>
+</nav>
+<main>
+
+<section id="summary">
+<h2>1. 핵심 요약</h2>
+<div class="kpis">
+<div class="kpi"><b>4개 행사</b><span>ISSCC 25·26, VLSI 25·26</span></div>
+<div class="kpi"><b>약 55편</b><span>PIM/CIM 관련 논문 (경계 사례 포함)</span></div>
+<div class="kpi"><b>약 30곳</b><span>CIM·PIM·근접 메모리 스타트업 (정리된 회사 포함)</span></div>
+<div class="kpi"><b>0편</b><span>산업계 DRAM-PIM 논문 (Samsung·SK hynix)</span></div>
+</div>
+<ul>
+<li><b>학회의 중심 문제가 바뀌었다.</b> 예전에는 ADC 부담과 아날로그 정확도였고, 지금은 <b>부동소수점·마이크로스케일링(MX) 포맷 지원</b>과 <b>LLM 메모리 대역폭</b>이다. ISSCC 2025 CIM 세션 7편 중 4편이 FP/MX 논문이고, 2026년에는 대부분의 매크로가 TFLOPS/W로 보고한다.</li>
+<li><b>LLM/트랜스포머가 CIM의 주 대상이 됐다.</b> KV 캐시, 디코딩 병목, 이상치, 비선형 연산을 3D DRAM 근접 연산, ReRAM 적층, CIM+NPU 하이브리드 SoC로 푼다. 시장의 d-Matrix, Fractile, Houmo, 微纳核芯도 "HBM 대역폭 벽 돌파"를 내세운다.</li>
+<li><b>메모리 종류가 다양해졌다.</b> SRAM 외에 gain-cell, MLC ReRAM(96Mb), charge-trap, FeFET NAND, 3D VRRAM, FTJ가 나온다. 아날로그 정확도는 "아날로그 예측 + 디지털 연산" 같은 하이브리드로 해결하는 추세다.</li>
+<li><b>양산 단계는 디지털 SRAM CIM이다.</b> 제품으로는 Axelera Europa, d-Matrix Corsair, Houmo M50이 있고, 학회에서는 TSMC(3nm→2nm DCIM 컴파일러), Intel(18A), MediaTek(3nm DCIM NPU)이 같은 방향이다. 아날로그 CIM(EnCharge, TetraMem, Mythic 차세대 칩)은 아직 출시·샘플·테이프아웃 단계다.</li>
+<li><b>산업계 DRAM-PIM 논문은 네 행사 모두에 없었다.</b> 학계 쪽에서 3D DRAM 근접 연산(Fudan)과 KAIST-Samsung DRAM-IMC가 나왔다. 한국은 독립 CIM 스타트업보다 메모리 회사가 주도하는 구도다.</li>
+<li><b>중국에 CIM 스타트업이 가장 많이 몰렸다.</b> 2026년에만 수억~수십억 위안 라운드가 5곳 이상이다. 미국·유럽은 데이터센터 LLM 추론에 큰돈이 몰렸고, Untether AI(AMD가 인력만 흡수)와 Rain AI(파산)는 정리됐다.</li>
+</ul>
+</section>
+
+<section id="map">
+<h2>2. 학회에서 나온 문제 ↔ 대응 스타트업 (핵심 매핑)</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>풀려는 문제</th><th>대표 논문 (학회·번호·기관)</th><th>같은 문제를 겨냥하는 스타트업</th></tr></thead>
+<tbody>
+<tr><td><b>LLM 디코딩 메모리 대역폭 벽 / KV 캐시</b></td><td>VLSI25 C17-3 CELLA(Tsinghua) · VLSI26 C7.4(PKU, KV 압축) · ISSCC26 30.7(Fudan 3D DRAM 근접 연산) · ISSCC26 31.1(ReRAM-on-logic) · ISSCC26 18.3 SMoLPU(KAIST·MIT)</td><td><b>d-Matrix</b>(SRAM DIMC → 3D DRAM Raptor), <b>Fractile</b>(DRAM-on-logic), <b>Houmo AI</b>(3D CIM), <b>微纳核芯</b>(3D-CIM), <b>亿铸科技</b>(3D DRAM CIM), <b>XCENA</b>(CXL 연산 메모리)</td></tr>
+<tr><td><b>부동소수점·MX 포맷 지원</b></td><td>ISSCC25 14.2(TSMC MX gain-cell), 14.3, 14.5 · ISSCC26 30.1(MXFP6/8), 30.5 · VLSI25 C1-1(TSMC FP16 DCIM) · VLSI26 C8.3, C8.5(FP8)</td><td>직접 내세우는 스타트업은 드묾. 데이터센터 디지털 CIM(<b>d-Matrix</b>, <b>Axelera</b>)이 사실상 해당. <span class="tag n">학계·파운드리 우위</span></td></tr>
+<tr><td><b>아날로그 정확도 / ADC 부담</b></td><td>ISSCC25 14.6(하이브리드) · ISSCC26 30.2(아날로그 예측-디지털 연산) · VLSI25 C17-1(KAIST-Samsung 차동 ADC) · VLSI26 T19.4(15-bit 광전 CIM)</td><td><b>EnCharge AI</b>(전하 도메인), <b>TetraMem</b>(MLC RRAM), <b>Sagence AI</b>(NOR 8-bit), <b>Areanna</b>(배열 안 ADC, 소식 끊김)</td></tr>
+<tr><td><b>비휘발 고밀도 가중치 저장</b></td><td>ISSCC26 30.3(NTHU-TSMC 96Mb MLC ReRAM), 30.2(charge-trap), 30.6(FeFET NAND) · VLSI25 T4-2(3D VRRAM), T14-1(TSMC MLC RRAM) · VLSI26 T18.1</td><td><b>TetraMem</b>, <b>Mythic</b>, <b>Sagence</b>, <b>知存 Witmem</b>, <b>Floadia</b>, <b>铭芯启睿</b>, <b>Weebit Nano</b>·<b>Crossbar</b>(IP), <b>SEMRON</b>, <b>Gemesys</b></td></tr>
+<tr><td><b>엣지·상시 동작 초저전력</b></td><td>VLSI26 C21.1(MediaTek TinyNPU), C8.2(1.16µW KWS), C9.x(BCI·뇌전증) · ISSCC26 18.4 SpikeRAM, 36.6</td><td><b>Blumind</b>, <b>Ambient Scientific</b>, <b>知存 Witmem</b>, <b>Synthara</b>, <b>Semunite</b>(한국), <b>Alpenglow Tek</b>(대만), <b>MemryX</b></td></tr>
+<tr><td><b>디지털 CIM 제품화·설계 자동화</b></td><td>VLSI25 C1-1 / VLSI26 C8.1(TSMC 3nm→2nm 컴파일러) · ISSCC26 30.9(Intel 18A 합성 가능), 30.4(무손실 압축 adder tree)</td><td><b>Axelera AI</b>, <b>d-Matrix</b>, <b>Houmo AI</b>, <b>苹芯 PIMCHIP</b>, <b>Synthara</b>(IP). <span class="tag x">파운드리 흡수 위협</span></td></tr>
+<tr><td><b>트랜스포머 비선형 연산·이상치 처리</b></td><td>VLSI25 C1-3 LLM-CIM(LUT) · VLSI26 C8.5(이상치 인지 FP8) · ISSCC26 31.1(outlier-free)</td><td class="muted">대응 스타트업이 명확하지 않음 <span class="tag n">빈 영역 후보</span></td></tr>
+<tr><td><b>온디바이스 학습 (쓰기 내구성)</b></td><td>ISSCC25 14.5 · VLSI25 JFS3-5(Weebit·CEA-Leti), T9-4(PKU 3D FeFET) · VLSI26 C7.4(RL 파인튜닝)</td><td><b>Gemesys</b>, <b>Weebit Nano</b></td></tr>
+<tr><td><b>DNN 밖의 활용</b> (추천·벡터 검색·SAT·Ising)</td><td>ISSCC26 13.1 HYDAR(Tsinghua·ByteDance·Huawei), 30.6(벡터 검색), 10.7, 10.10(SAT) · VLSI25 C1-5, C17-4</td><td class="muted">상용 스타트업 거의 없음. 13.1 참여사 Elemem은 RRAM 회사로 보이나 미확인 <span class="tag n">빈 영역 후보</span></td></tr>
+<tr><td><b>DRAM-PIM</b> (HBM/LPDDR 안 연산)</td><td>산업계 논문 없음. 학계: VLSI25 C17-1 DIAL(KAIST-Samsung) · ISSCC26 30.7</td><td><b>UPMEM</b>(2025~26 소식 없음), <b>NeuroBlade</b>(AWS 인수설, 미확인), <b>DEEPX</b>(Samsung LPDDR5X-PIM 채택 예정, 2027)</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="isscc25">
+<h2>3-1. ISSCC 2025 (2025-02, 샌프란시스코) — Session 14 "Compute-in-Memory" 외</h2>
+<p class="src">출처: <a href="https://static1.squarespace.com/static/6130ef779c7a2574bd4b8888/t/683f3fe9980549107bd59c92/1748975595199/ISSCC2025AdvanceProgram.pdf">Advance Program</a> · <a href="https://static1.squarespace.com/static/6130ef779c7a2574bd4b8888/t/683f41498b09f01a5864a5fc/1748975949054/ISSCC2025PressKit.pdf">Press Kit</a></p>
+<input class="filter" placeholder="표 안에서 검색 (예: FP, MRAM, Tsinghua)">
+<div class="tablewrap"><table>
+<thead><tr><th>#</th><th>내용</th><th>기관</th><th>메모리</th><th>A/D</th><th>풀려는 문제</th><th>주요 수치</th></tr></thead>
+<tbody>
+<tr><td>14.1</td><td>베이지안 NN용 STT-MRAM 이종(근접+인메모리) CIM</td><td>NTHU, TSMC</td><td>STT-MRAM</td><td><span class="tag h">하이브리드</span></td><td>NVM 잡음·비이상성</td><td class="num">104.5 TOPS/W</td></tr>
+<tr><td>14.2</td><td>마이크로스케일링 멀티모드 gain-cell CIM</td><td>TSMC, NTHU, ITRI</td><td>Gain-cell</td><td class="muted">미확인</td><td>MX/FP 포맷 호환</td><td class="num">133.5 TFLOPS/W (MXINT8)</td></tr>
+<tr><td>14.3</td><td>broadcast-alignment FP CIM (CNN·트랜스포머)</td><td>Southeast Univ., Tsinghua</td><td>SRAM(추정)</td><td class="muted">미확인</td><td>FP 정렬 오버헤드</td><td class="num">62.84 TFLOPS/W</td></tr>
+<tr><td>14.4</td><td>희소성 한계 근접 full-datapath CIM</td><td>Tsinghua</td><td>SRAM(추정)</td><td class="muted">미확인</td><td>희소성 활용, FP 오차</td><td class="num">51.6 TFLOPS/W (FP16)</td></tr>
+<tr><td>14.5</td><td>정확/근사 이중모드 전치 6T-SRAM CIM (FP 학습·추론)</td><td>IME-CAS 외</td><td>6T SRAM</td><td><span class="tag d">디지털</span></td><td>엣지 FP 학습</td><td class="num">192.3 TFLOPS/W</td></tr>
+<tr><td>14.6</td><td>비트 회전 하이브리드 CIM + 협조 양자화기</td><td>Southeast Univ.</td><td>SRAM(추정)</td><td><span class="tag h">하이브리드</span></td><td>디지털/아날로그 분업, ADC 부담</td><td class="num">67.8 TOPS/W</td></tr>
+<tr><td>14.7</td><td>NeuroPilot 경로 탐색 CIM</td><td>Southeast Univ.</td><td class="muted">미확인</td><td class="muted">미확인</td><td>그래프 탐색</td><td class="num">69.4 fJ/node</td></tr>
+<tr><td>37.3</td><td>MRAM 내장 28nm 종단 간 인메모리 연산 프로세서</td><td>Samsung SAIT, SNU, Harvard</td><td>eMRAM</td><td>IMC</td><td>매크로→프로세서 확장, 보정</td><td class="num">20 TOPS/W</td></tr>
+<tr><td>37.6</td><td>확산 모델 가속기, BL 분할 CIM</td><td>Peking Univ.</td><td>SRAM DCIM + eDRAM</td><td><span class="tag d">디지털</span></td><td>대역폭·매크로 활용률</td><td class="num">60.81 TFLOPS/W</td></tr>
+<tr><td>15.3</td><td>불확실성 정량화 부정맥 검출 (아날로그 인메모리 GRNG)</td><td>Notre Dame</td><td class="muted">미확인</td><td><span class="tag a">아날로그</span></td><td>베이지안 연산 비용</td><td class="num">1.75 µJ/추론</td></tr>
+<tr><td>37.5</td><td>SKADI K-SAT 솔버 (경계 사례)</td><td>Peking Univ.</td><td>SRAM</td><td class="muted">미확인</td><td>SAT</td><td class="num">17.1 ms</td></tr>
+</tbody></table></div>
+<p class="note">DRAM-PIM 기술 논문은 없다. Samsung 기조연설(1.3 "AI Revolution Driven by Memory")과 Memory Wall 포럼에서만 다뤘다.</p>
+</section>
+
+<section id="isscc26">
+<h2>3-2. ISSCC 2026 (2026-02, 샌프란시스코) — Session 30 "Compute-in-Memory" 외</h2>
+<p class="src">출처: <a href="https://submissions.mirasmart.com/ISSCC2026/PDF/ISSCC2026AdvanceProgram.pdf">Advance Program</a> · <a href="https://static1.squarespace.com/static/6130ef779c7a2574bd4b8888/t/69a9c050c62f5720adbc05eb/1772732500368/ISSCC2026PressKit.pdf">Press Kit</a>. 프로그램에 제목만 있어서 "풀려는 문제"는 제목을 보고 해석한 것이다.</p>
+<input class="filter" placeholder="표 안에서 검색">
+<div class="tablewrap"><table>
+<thead><tr><th>#</th><th>내용</th><th>기관</th><th>메모리</th><th>A/D</th><th>풀려는 문제</th><th>수치(제목)</th></tr></thead>
+<tbody>
+<tr><td>30.1</td><td>MXFP6/MXFP8 CIM 매크로</td><td>Southeast, Xiaomi, PKU</td><td>SRAM(추정)</td><td><span class="tag d">디지털(추정)</span></td><td>MX-FP 정확도·에너지 균형</td><td class="num">127.54 TFLOPS/W</td></tr>
+<tr><td>30.2</td><td>12nm 4Mb charge-trap CIM, 아날로그 예측-디지털 연산</td><td>IMECAS, Columbia</td><td>Charge-trap</td><td><span class="tag h">하이브리드</span></td><td>아날로그 효율과 디지털 정확도 동시 확보</td><td class="num">104.56~137.75 TFLOPS/W</td></tr>
+<tr><td>30.3</td><td>22nm 96Mb 비선형 MLC ReRAM CIM</td><td>NTHU, TSMC</td><td>MLC ReRAM</td><td><span class="tag a">아날로그</span></td><td>밀도·보존성, Mamba 지원</td><td class="num">50.6~90.2 TFLOPS/W</td></tr>
+<tr><td>30.4</td><td>무손실 압축기 CIM (INT+FP)</td><td>Xidian</td><td>SRAM(추정)</td><td><span class="tag d">디지털(추정)</span></td><td>adder tree 면적·에너지</td><td class="num">106.85 TOPS/W</td></tr>
+<tr><td>30.5</td><td>다중 포맷 gain-cell CIM</td><td>NTHU, TSMC</td><td>Gain-cell</td><td class="muted">미확인</td><td>포맷 범용성, 밀도</td><td class="num">120.5 TFLOPS/W</td></tr>
+<tr><td>30.6</td><td>FeFET NAND 위상 도메인 근접 연산, 근사 최근접 이웃 검색</td><td>IMECAS, Columbia</td><td>FeFET NAND</td><td><span class="tag a">아날로그</span></td><td>대용량 벡터 검색</td><td class="num">166.8 TOPS/W</td></tr>
+<tr><td>30.7</td><td>3D 2-DRAM-1-로직 근접 연산 (엣지 LLM)</td><td>Fudan 외</td><td>3D DRAM</td><td><span class="tag d">디지털 근접 연산</span></td><td>엣지 LLM 대역폭</td><td class="num">12.77 GB/s/mm²</td></tr>
+<tr><td>30.8</td><td>1~8b 가변 완전 디지털 SRAM CIM (SNN-CNN)</td><td>NTHU, ITRI</td><td>SRAM</td><td><span class="tag d">디지털</span></td><td>가변 정밀도</td><td class="num">444.21 TOPS/W</td></tr>
+<tr><td>30.9</td><td>완전 합성 가능 디지털 CIM, Intel 18A</td><td>Intel</td><td>SRAM(추정)</td><td><span class="tag d">디지털</span></td><td>설계 이식성, zero-point INT8</td><td class="num">147 TOPS/W, 250 TOPS/mm²</td></tr>
+<tr><td>13.1</td><td>HYDAR 하이브리드 RRAM 추천 시스템 가속기</td><td>Tsinghua, ByteDance, Huawei, Elemem 외</td><td>RRAM</td><td><span class="tag h">하이브리드</span></td><td>추천 시스템</td><td class="num">1574K QPS/W</td></tr>
+<tr><td>18.3</td><td>SMoLPU MoE 추측 디코딩 LPU, NPU-CIM</td><td>KAIST, MIT</td><td>CIM(미확인)</td><td>—</td><td>MoE LLM 분담</td><td class="num">122.1 µJ/token</td></tr>
+<tr><td>18.2</td><td>스트리밍 ASR, MX CIM + TCAM</td><td>PKU</td><td>SRAM CIM</td><td>—</td><td>음성 인식 중복 제거</td><td class="num">1.87 ms/frame</td></tr>
+<tr><td>18.4</td><td>SpikeRAM 이벤트 기반 SNN, 온칩 학습</td><td>HKUST(GZ), SynSense</td><td class="muted">미확인</td><td>—</td><td>초저전력 학습</td><td class="num">48.1 pW/synapse/bit</td></tr>
+<tr><td>7.3</td><td>VoxCAD dToF SoC, eDRAM CIM</td><td>U. Macau, KAIST</td><td>eDRAM</td><td>—</td><td>3D 인식</td><td class="num">—</td></tr>
+<tr><td>10.7 / 10.10</td><td>SAT 솔버 (CAM-CIM / 확률적 CIM)</td><td>PKU / UCSB</td><td>SRAM·혼성</td><td>—</td><td>SAT</td><td class="num">—</td></tr>
+<tr><td>31.1</td><td>ReRAM-on-logic 이상치 없는 LLM 가속기 (CIM 여부 미확인)</td><td>HKUST, Hefei Reliance Memory</td><td>적층 ReRAM</td><td>—</td><td>가중치 온칩화</td><td class="num">14~136 token/s</td></tr>
+</tbody></table></div>
+<p class="note">Samsung·SK hynix의 DRAM 논문(HBM4, LPDDR6, GDDR7)은 있었지만 PIM 논문은 없었다.</p>
+</section>
+
+<section id="vlsi25">
+<h2>3-3. VLSI 2025 (2025-06, 교토)</h2>
+<p class="src">출처: <a href="https://archive.vlsisymposium.org/25web/wp-content/uploads/VLSI2025_Advanceprogram0611.pdf">Advance Program</a> · C = Circuits 트랙, T = Technology 트랙</p>
+<input class="filter" placeholder="표 안에서 검색">
+<div class="tablewrap"><table>
+<thead><tr><th>ID</th><th>내용</th><th>기관</th><th>메모리</th><th>A/D</th><th>풀려는 문제</th><th>수치</th></tr></thead>
+<tbody>
+<tr><td>C1-1</td><td>3nm INT8/FP16 디지털 CIM 컴파일러</td><td>TSMC</td><td>SRAM</td><td><span class="tag d">디지털</span></td><td>선단 공정 DCIM 제품화, FP</td><td class="num">124.6 TOPS/W, 28.6 TFLOPS/W</td></tr>
+<tr><td>C1-3</td><td>LLM-CIM, 입력 LUT 기반</td><td>Tsinghua, HKUST</td><td>SRAM</td><td><span class="tag d">디지털</span></td><td>LLM 이상치·비선형 연산</td><td class="num">126.7 TOPS/W</td></tr>
+<tr><td>C17-1</td><td>DIAL DRAM 인메모리 가속기, twisted 차동 ADC</td><td>KAIST, Samsung</td><td>DRAM</td><td><span class="tag h">혼성</span></td><td>DRAM-IMC의 ADC·LUT 부담</td><td class="num">55.4 TFLOPS/W (GPT-2)</td></tr>
+<tr><td>C17-2</td><td>ReRAM-CIM + 전치 SRAM-CIM 하이브리드 nvProcessor</td><td>NTHU, TSMC</td><td>ReRAM+SRAM</td><td><span class="tag h">하이브리드</span></td><td>어텐션의 동적 가중치</td><td class="num">41.8 TFLOPS/W</td></tr>
+<tr><td>C17-3</td><td>CELLA 엣지 LLM 가속기</td><td>Tsinghua, HKUST</td><td>SRAM(MAC+CAM)</td><td><span class="tag d">디지털</span></td><td>디코딩 병목, KV 캐시</td><td class="num">31.32 token/s</td></tr>
+<tr><td>C1-2</td><td>NeuC-CIM 전하 도메인 SNN</td><td>HKUST(GZ)</td><td>SRAM</td><td><span class="tag a">아날로그</span></td><td>비선형성·불일치</td><td class="num">1.3 pJ/SOP</td></tr>
+<tr><td>C1-5 / C17-4</td><td>Ising·SAT CIM</td><td>UCSB, KAIST, 1QBit</td><td>SRAM</td><td>디지털/혼성</td><td>조합 최적화</td><td class="num">—</td></tr>
+<tr><td>C23-4</td><td>암호화+처리 매크로 (차등 프라이버시)</td><td>ITRI, NYCU</td><td class="muted">미확인</td><td>—</td><td>프라이버시</td><td class="num">5827 TOPS/W</td></tr>
+<tr><td>T4-2</td><td>8층 3D VRRAM 모놀리식 CIM</td><td>CAS, BIT</td><td>3D RRAM</td><td><span class="tag a">아날로그</span></td><td>밀도</td><td class="num">204.8 GOPS/mm²</td></tr>
+<tr><td>TFS1-3</td><td>2T0C DRAM + RRAM M3D 점구름 가속</td><td>Peking Univ.</td><td>DRAM+RRAM</td><td><span class="tag a">아날로그</span></td><td>데이터 이동</td><td class="num">2.56배 효율</td></tr>
+<tr><td>TFS1-4</td><td>하이브리드 FTJ 아날로그 CIM 셀</td><td><b>SK hynix</b></td><td>HZO FTJ</td><td><span class="tag a">아날로그</span></td><td>FTJ 온전도·온오프비</td><td class="num">224.4 TOPS/W</td></tr>
+<tr><td>T14-1</td><td>12nm 8Mb MLC RRAM (CIM용)</td><td>TSMC</td><td>RRAM</td><td><span class="tag a">아날로그</span></td><td>MLC 내구성·보존성</td><td class="num">1만 회, 10년</td></tr>
+<tr><td>T9-4</td><td>3D NOR FeFET 온칩 학습</td><td>Peking Univ.</td><td>3D FeFET</td><td>소자</td><td>학습용 내구성</td><td class="num">10¹¹ 회</td></tr>
+<tr><td>JFS3-5</td><td>저항 메모리 온칩 맞춤 학습</td><td><b>Weebit Nano</b>, CEA-Leti</td><td>ReRAM</td><td><span class="tag a">아날로그</span></td><td>쓰기 내구성</td><td class="num">Omniglot &gt;97%</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="vlsi26">
+<h2>3-4. VLSI 2026 (2026-06, 호놀룰루)</h2>
+<p class="src">출처: <a href="https://archive.vlsisymposium.org/26web/wp-content/uploads/2026/05/VLSI26_Program_Finalv2.pdf">Technical Program</a></p>
+<input class="filter" placeholder="표 안에서 검색">
+<div class="tablewrap"><table>
+<thead><tr><th>ID</th><th>내용</th><th>기관</th><th>메모리</th><th>A/D</th><th>풀려는 문제</th><th>수치</th></tr></thead>
+<tbody>
+<tr><td>C8.1</td><td>2nm 디지털 CIM 컴파일러</td><td>TSMC</td><td>SRAM</td><td><span class="tag d">디지털</span></td><td>2nm 밀도·유연성</td><td class="num">234.4 TOPS/W, 511.9 TOPS/mm²</td></tr>
+<tr><td>C8.3</td><td>joint-alignment FP CIM, ISO26262 ASIL-D</td><td>Tsinghua, HKUST</td><td>SRAM</td><td><span class="tag d">디지털 FP</span></td><td>FP 정렬 손실, 기능 안전(자동차)</td><td class="num">44.15 TFLOPS/W</td></tr>
+<tr><td>C8.5</td><td>이상치 인지 FP8 CIM (엣지 트랜스포머)</td><td>HUST, HKUST</td><td>SRAM</td><td><span class="tag d">디지털 FP8</span></td><td>FP 이상치</td><td class="num">24.85~80.59 TFLOPS/W</td></tr>
+<tr><td>C8.2</td><td>Mask-ROM IMC + SRAM NMC 키워드 인식</td><td>U. Macau, EPFL</td><td>ROM+SRAM</td><td><span class="tag h">혼성</span></td><td>가중치 로딩 에너지</td><td class="num">1.16 µW</td></tr>
+<tr><td>C8.4</td><td>VCMA-MTJ 시냅스+뉴런 겸용</td><td>HKUST 외</td><td>MRAM</td><td><span class="tag a">아날로그</span></td><td>쓰기 에너지</td><td class="num">—</td></tr>
+<tr><td>C7.4</td><td>추론 LLM 가속기, 2단계 KV 압축 + RL 파인튜닝</td><td>Peking Univ.</td><td>SRAM CIM</td><td><span class="tag d">디지털</span></td><td>KV 캐시, 온디바이스 학습</td><td class="num">KV 2.03배 감소</td></tr>
+<tr><td>C21.1</td><td>TinyNPU 3nm DCIM (웨어러블 상시 추론)</td><td><b>MediaTek</b></td><td>SRAM</td><td><span class="tag d">디지털</span></td><td>상시 동작 에너지</td><td class="num">배터리 최대 10일</td></tr>
+<tr><td>C21.4</td><td>VLA 로봇 엣지 프로세서, 하이브리드 근접 메모리 연산</td><td>SUSTech, Hefei Reliance Memory</td><td>RRAM+SRAM</td><td><span class="tag d">디지털</span></td><td>외부 메모리 접근</td><td class="num">6.7 ms</td></tr>
+<tr><td>C23.3</td><td>HCNP 하이브리드 CIM-NPU (HMD)</td><td><b>UNIST, 연세대</b></td><td>SRAM CIM</td><td><span class="tag d">디지털</span></td><td>혼합 워크로드, KV 메모리</td><td class="num">70.2 TOPS/W</td></tr>
+<tr><td>C9.1 / C9.3</td><td>BCI·뇌전증 CIM SoC</td><td>EPFL 외</td><td>SRAM CIM</td><td>—</td><td>초저전력 생체 신호</td><td class="num">47 µW / 1.18 µW/ch</td></tr>
+<tr><td>T18.2</td><td>M3D IGZO 2T0C gain cell 어텐션 + CFET SRAM DCIM</td><td>IME-CAS, Tsinghua</td><td>Gain cell+SRAM</td><td><span class="tag h">혼성</span></td><td>어텐션 K/V를 메모리 안에 저장</td><td class="num">8.93배</td></tr>
+<tr><td>T19.4</td><td>15-bit 광전 하이브리드 CIM (FeFET)</td><td>HKUST(GZ)</td><td>FeFET 광메모리</td><td><span class="tag a">아날로그</span></td><td>아날로그 정밀도</td><td class="num">15-bit</td></tr>
+<tr><td>JFS2.1</td><td>유연 M3D RRAM CIM (AR 콘택트렌즈)</td><td>Tsinghua, PKU</td><td>RRAM</td><td><span class="tag d">디지털</span></td><td>유연 집적</td><td class="num">—</td></tr>
+<tr><td>T18.1</td><td>12nm 3-bit/cell RRAM (CIM 여부 미확인)</td><td>Tsinghua, InnoMem</td><td>RRAM</td><td>—</td><td>엣지 AI용 밀도</td><td class="num">10만 회</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="startups">
+<h2>4-1. 핵심 CIM/PIM 스타트업 (중국 외)</h2>
+<p class="src">투자금은 출처에 적힌 것만 실었다. 성능은 회사 주장. 상태는 2026-12 기준.</p>
+<input class="filter" placeholder="표 안에서 검색 (예: RRAM, 데이터센터)">
+<div class="tablewrap"><table>
+<thead><tr><th>회사</th><th>본사</th><th>기술</th><th>시장</th><th>현재 상태</th><th>최근 투자</th><th>출처</th></tr></thead>
+<tbody>
+<tr><td><b>d-Matrix</b></td><td>미국</td><td><span class="tag d">디지털</span> SRAM IMC → 3D DRAM(Raptor)</td><td>데이터센터 LLM 추론</td><td>Corsair 양산 출하(2026-06), Raptor 초기 실리콘</td><td>시리즈 C $275M, 기업가치 $2B (2025-11), 누적 약 $450M</td><td><a href="https://www.hpcwire.com/off-the-wire/d-matrix-closes-275m-series-c-funding-bringing-total-raised-to-450m">HPCwire</a> · <a href="https://servethehome.com/d-matrix-raptor-3d-dram-accelerator-for-generative-inference-at-hot-chips-2026">STH</a></td></tr>
+<tr><td><b>Axelera AI</b></td><td>네덜란드</td><td><span class="tag d">디지털</span> SRAM IMC + RISC-V</td><td>엣지 → 엔터프라이즈·DC</td><td>Metis 출하 중, Europa(629 TOPS) 2026-09 출하</td><td>$250M 이상 (2026-02)</td><td><a href="https://siliconangle.com/2026/02/24/edge-ai-chip-startup-axelera-ai-raises-250m-funding-round/">SiliconANGLE</a> · <a href="https://www.hpcwire.com/aiwire/2026/09/15/axelera-ai-launches-europa-aipu-for-enterprise-and-data-center-inference/">HPCwire</a></td></tr>
+<tr><td><b>Fractile</b></td><td>영국</td><td><span class="tag n">근접 메모리</span> 로직 위에 DRAM 적층 (인메모리로 출발)</td><td>DC LLM·에이전트 추론</td><td>미출시, 2027년 출시 목표</td><td>시리즈 C $720M (2026-11)</td><td><a href="https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips/">TechCrunch</a></td></tr>
+<tr><td><b>EnCharge AI</b></td><td>미국</td><td><span class="tag a">아날로그</span> 전하 도메인 SRAM CIM (Princeton Verma 교수)</td><td>PC·엣지</td><td>EN100 발표(2025-05), 출하·가격 미공개</td><td>시리즈 B $100M 이상 (2025-02)</td><td><a href="https://techcrunch.com/2025/02/13/encharge-raises-100m-to-accelerate-ai-using-analog-chips/">TechCrunch</a> · <a href="https://www.jonpeddie.com/news/encharge-brings-analog-compute-to-m-2/">JPR</a></td></tr>
+<tr><td><b>Mythic</b></td><td>미국</td><td><span class="tag a">아날로그</span> 플래시 CIM</td><td>엣지·국방 → DC(Vanguard, 2027)</td><td>M1에서 Qwen 2.5 시연 (2026-12)</td><td>$125M, DCVC 주도 (2025-12)</td><td><a href="https://www.businesswire.com/news/home/20251217546249/en/">BusinessWire</a> · <a href="https://www.mythic.ai/vanguard">Mythic</a></td></tr>
+<tr><td><b>Sagence AI</b><br><span class="muted">(옛 Analog Inference)</span></td><td>미국</td><td><span class="tag a">아날로그</span> NOR 플래시 8-bit</td><td>엣지 → DC LLM</td><td>2024-11 공개 후 소식 없음</td><td>누적 약 $50~58M (미확인)</td><td><a href="https://techcrunch.com/2024/11/18/sagence-is-building-analog-chips-to-run-ai/">TechCrunch</a></td></tr>
+<tr><td><b>TetraMem</b></td><td>미국</td><td><span class="tag a">아날로그</span> MLC RRAM (UMass 출신)</td><td>엣지</td><td>22nm 검증(2026-05), 12nm 테이프아웃(2026-10). SK hynix와 협력</td><td>금액 미확인 (SK hynix·SK Square 투자)</td><td><a href="https://www.businesswire.com/news/home/20261027687318/en">BusinessWire</a></td></tr>
+<tr><td><b>Blumind</b></td><td>캐나다</td><td><span class="tag a">아날로그</span> (트랜지스터 하나에 8-bit)</td><td>상시 동작 엣지</td><td>고객 PoC 단계</td><td>시리즈 A C$20M (2025-04)</td><td><a href="https://betakit.com/blumind-secures-20-million-series-a-to-build-the-ai-chip-wed-have-if-computers-didnt-exist">BetaKit</a></td></tr>
+<tr><td><b>SEMRON</b></td><td>독일</td><td><span class="tag a">아날로그</span> memcapacitor, 3D 적층</td><td>모바일 LLM</td><td>제품 전 단계, 최근 소식 없음</td><td>시드 €7.3M (2024-01)</td><td><a href="https://tech.eu/2024/01/30/semron-secures-eur73m-seed-funding/">tech.eu</a></td></tr>
+<tr><td><b>Gemesys</b></td><td>독일</td><td><span class="tag a">아날로그</span> 멤리스터, 온디바이스 학습</td><td>엣지</td><td>데모 단계</td><td>프리시드 €8.6M (2024-11)</td><td><a href="https://www.amadeuscapital.com/gemesys-secures-e8-6m-pre-seed-funding-to-transform-ai-on-edge-devices/">Amadeus</a></td></tr>
+<tr><td><b>Synthara</b></td><td>스위스</td><td><span class="tag d">디지털</span> SRAM CIM IP 라이선스</td><td>임베디드·MCU</td><td>IP 사업</td><td>$11M 이상 (2024-06)</td><td><a href="https://www.eenewseurope.com/en/synthara-raises-11m-for-in-memory-compute-adds-hermann-hauser">eeNews</a></td></tr>
+<tr><td><b>Ambient Scientific</b></td><td>미국·인도</td><td><span class="tag a">아날로그</span> SRAM 안 MAC</td><td>상시 동작 엣지</td><td>샘플 후 양산 연기 보도</td><td>시리즈 A $17M (시기 미확인)</td><td><a href="https://techinsights.com/vendor/ambient-scientific">TechInsights</a></td></tr>
+<tr><td><b>Floadia</b></td><td>일본</td><td><span class="tag a">아날로그</span> SONOS 플래시</td><td>엣지</td><td>2021년 시제품, 최근 소식 없음</td><td class="muted">미확인</td><td><a href="https://www.techpowerup.com/289944/floadia-develops-memory-technology-that-retains-ultra-high-precision-analog-data-for-extended-periods">TechPowerUp</a></td></tr>
+<tr><td><b>Semunite</b></td><td>한국</td><td><span class="tag n">PIM 성격</span> 메모리 중심 NPU</td><td>상시 음성</td><td>테스트칩 실리콘 확보 (2026-06, 출처 1건)</td><td class="muted">미확인</td><td><a href="https://www.jonpeddie.com/techwatch/semunite-tests-memory-centric-npu-in-silicon/">JPR</a></td></tr>
+<tr><td><b>Alpenglow Tek</b></td><td>대만</td><td>CIM 기반 NPU</td><td>초저전력 엣지</td><td>SEMICON Taiwan 2026 스타트업 무대</td><td class="muted">미확인</td><td><a href="https://semicontaiwan.org/zh/startups_stage2026_Alpenglow">SEMICON TW</a></td></tr>
+<tr><td><b>Areanna</b></td><td>미국</td><td><span class="tag a">아날로그</span> 배열 안 ADC SRAM CIM</td><td>엣지</td><td>2021년 이후 소식 없음</td><td class="muted">미확인</td><td><a href="https://www.eetasia.com/areanna-transforms-compute-in-memory/">EE Times Asia</a></td></tr>
+<tr><td><b>Untether AI</b> <span class="tag x">정리</span></td><td>캐나다</td><td>at-memory 디지털</td><td>—</td><td>2025-06 AMD가 인력만 흡수, 제품 단종</td><td>—</td><td><a href="https://www.tomshardware.com/tech-industry/amd-scoops-entire-untether-ai-chip-team-canada-ai-inference-outfit-will-cease-product-support">Tom's HW</a></td></tr>
+<tr><td><b>Rain AI</b> <span class="tag x">정리</span></td><td>미국</td><td>CIM + RISC-V</td><td>—</td><td>투자 실패로 사실상 파산, 특허는 OpenAI가 인수했다는 보도</td><td>—</td><td><a href="https://startupwired.com/2025/05/16/rain-ai-the-rise-and-fall-of-a-chipmaking-challenger/">StartupWired</a></td></tr>
+</tbody></table></div>
+</section>
+
+<section id="china">
+<h2>4-2. 중국</h2>
+<input class="filter" placeholder="표 안에서 검색">
+<div class="tablewrap"><table>
+<thead><tr><th>회사</th><th>기술</th><th>시장</th><th>상태</th><th>최근 투자</th><th>출처</th></tr></thead>
+<tbody>
+<tr><td><b>Houmo AI (后摩智能)</b></td><td><span class="tag d">디지털</span> SRAM CIM → 3D CIM</td><td>자동차 → 엣지·PC LLM</td><td>M50 출시(2025-07), 설계 수주 150건 이상, Lenovo PC 탑재</td><td>B라운드 수십억 위안 (2026-11)</td><td><a href="https://finance.eastmoney.com/a/202611053922568420.html">Eastmoney</a></td></tr>
+<tr><td><b>知存科技 Witmem</b></td><td><span class="tag a">아날로그</span> NOR 플래시</td><td>TWS·보청기 → LLM</td><td>WTM2101 2022년부터 양산, 2024년 매출 1억 위안 이상</td><td>B2 2억 위안 (2023-01)이 마지막 확인</td><td><a href="https://news.10jqka.com.cn/20260527/c677022517.shtml">10jqka</a></td></tr>
+<tr><td><b>微纳核芯</b></td><td>3D-CIM, SRAM CIM</td><td>엣지~클라우드 LLM</td><td>1세대 칩 3종 테이프아웃, 2027 초 샘플 공급</td><td>C1 10억 위안 (2026-09)</td><td><a href="https://finance.eastmoney.com/a/202609093869638380.html">Eastmoney</a></td></tr>
+<tr><td><b>九天睿芯 Reexen</b></td><td><span class="tag h">혼성</span> SRAM CIM</td><td>휴대폰·PC</td><td>양산 중 (vivo·Honor·Lenovo 협력 보도)</td><td>누적 10억 위안 (2026-10)</td><td><a href="https://m.chinaventure.com.cn/news/114-20261023-393726.html">ChinaVenture</a></td></tr>
+<tr><td><b>亿铸科技</b></td><td>RRAM CIM → 3D DRAM CIM</td><td>DC LLM</td><td>WAIC 2026에서 발표</td><td>10억 위안 이상 (2026-10, 시점 불일치)</td><td><a href="https://www.donews.com/news/detail/1/6752119.html">DoNews</a></td></tr>
+<tr><td><b>铭芯启睿</b></td><td>고밀도 RRAM CIM</td><td>소비자~DC</td><td>LPU 개발 중 (테이프아웃 전)</td><td>A라운드 4억 위안 이상 (2026-10)</td><td><a href="https://finance.eastmoney.com/a/202610193899946064.html">Eastmoney</a></td></tr>
+<tr><td><b>苹芯 PIMCHIP</b></td><td><span class="tag d">디지털</span> SRAM CIM NPU</td><td>엣지</td><td>N300·S300 출시 (2025-08)</td><td>시리즈 A 약 $10M (2022)</td><td><a href="https://pandaily.com/pimchip-technology-surpasses-10m-in-round-a-financing">Pandaily</a></td></tr>
+</tbody></table></div>
+</section>
+
+<section id="adj">
+<h2>4-3. 인접 영역 (근접 메모리, DRAM-PIM, 메모리 IP)</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>회사</th><th>본사</th><th>내용</th><th>상태 / 출처</th></tr></thead>
+<tbody>
+<tr><td><b>XCENA</b> (옛 MetisX)</td><td>한국</td><td>CXL 연산 메모리 (DRAM 옆에 RISC-V)</td><td>시리즈 B $135M, 기업가치 $570M (2026-05) — <a href="https://techcrunch.com/2026/05/29/xcena-secures-135m-at-570m-valuation-betting-on-memory-as-ais-real-bottleneck/">TechCrunch</a></td></tr>
+<tr><td><b>DEEPX</b></td><td>한국</td><td>CIM 아님. 2세대 칩에 Samsung LPDDR5X-PIM 채택 예정 (2027)</td><td><a href="https://zdnet.co.kr/view?no=20260604144929">ZDNet Korea</a></td></tr>
+<tr><td><b>UPMEM</b></td><td>프랑스</td><td>DDR-PIM (DPU), 차세대 LPDDR5X-PIM</td><td>2025~26 소식 없음 — <a href="https://embeddedcomputing.com/technology/storage/semidynamics-risc-v-technology-powers-upmems-next-gen-ai-processing-in-memory-chips">Embedded Computing</a></td></tr>
+<tr><td><b>NeuroBlade</b></td><td>이스라엘</td><td>DRAM 근접 연산, SQL 분석</td><td>AWS(Annapurna) 인수설, 미확인 — <a href="https://www.cbinsights.com/company/neuroblade-1">CB Insights</a></td></tr>
+<tr><td><b>MemryX</b></td><td>미국</td><td>at-memory 데이터플로우 엣지 가속기</td><td>시리즈 B $44M (2025-03) — <a href="https://siliconangle.com/2025/03/28/edge-ai-semiconductor-maker-memryx-raises-44m">SiliconANGLE</a></td></tr>
+<tr><td><b>Weebit Nano</b></td><td>이스라엘·호주 (상장사)</td><td>ReRAM IP, IMC 연구 키트(2026-11), 한국 정부 아날로그 CIM 과제 참여</td><td><a href="https://www.allaboutcircuits.com/news/weebit-accelerates-future-of-in-memory-compute-with-new-research-program/">All About Circuits</a></td></tr>
+</tbody></table></div>
+<p class="note">CIM이 아니라서 제외한 회사: Taalas(하드와이어드 ASIC, AMD 인수 발표), Neuchips, Mobilint, Rebellions, FuriosaAI, HyperAccel, Recogni, Graphcore, Lightmatter.</p>
+</section>
+
+<section id="insight">
+<h2>5. 시사점 (경쟁·시장 관점)</h2>
+<ul>
+<li><b>학회와 시장이 겹치는 영역은 LLM 메모리 병목이다.</b> 학계는 3D DRAM 근접 연산, KV 압축, ReRAM-on-logic으로 푼다. 시장에서는 d-Matrix, Fractile, Houmo, 微纳核芯, 亿铸가 같은 문제를 겨냥한다. 경쟁이 가장 치열하고 자금이 가장 많이 몰린 영역이다.</li>
+<li><b>학계가 앞서고 스타트업은 아직 적은 영역</b>(차별화 여지가 있다):
+<ul><li>FP/MX 포맷 CIM</li><li>트랜스포머 이상치·비선형 연산 처리</li><li>CIM을 추천 시스템·벡터 검색·SAT에 쓰는 응용</li><li>기능 안전(ASIL-D) CIM</li></ul></li>
+<li><b>아날로그 CIM은 학계에서 하이브리드 구조로 정확도 문제를 풀고 있지만, 상용화는 늦다.</b> EnCharge는 출하 미공개, Mythic 차세대 칩은 2027년이고, Untether와 Rain은 정리됐다. 투자 관점에서 리스크가 높다.</li>
+<li><b>파운드리와 대기업이 직접 들어오고 있다.</b> TSMC(2nm DCIM 컴파일러, MLC RRAM), Intel(18A DCIM), MediaTek(3nm DCIM NPU)이 그렇다. SRAM DCIM은 IP나 내장 블록으로 흡수될 수 있어 독립 스타트업에는 위협이다.</li>
+<li><b>한국:</b> 학계(KAIST, UNIST, 연세대, SNU)는 활발하지만 상용 CIM 칩 스타트업은 드물다. 메모리 회사 중심(Samsung PIM, SK hynix와 TetraMem 협력)으로 움직이고, 독립 CIM 스타트업은 공백에 가깝다.</li>
+</ul>
+</section>
+
+<section id="limits">
+<h2>6. 한계와 미확인 사항</h2>
+<ul>
+<li>논문 정보는 학회 공식 프로그램과 프레스킷에서 가져왔다. IEEE Xplore 본문은 확인하지 않았다. ISSCC 2026은 제목만 있어서 메모리 종류와 A/D 구분 일부는 추정이다.</li>
+<li>VLSI 프로그램 PDF는 텍스트 추출 중 일부 글자가 깨졌다. "DRAM-PIM 논문 없음"은 "찾지 못함"으로 읽어야 한다.</li>
+<li>투자액이 출처마다 다른 경우가 있다(EnCharge 누적액, Sagence, 亿铸 시점). 설립 연도 일부는 추정이고, 성능 수치는 모두 회사 주장이다.</li>
+<li>일본(Floadia 외)과 대만(Alpenglow 외) 스타트업은 덜 조사됐다. 논문 저자와 스타트업의 직접 연결은 일부만 확인했다: Weebit(VLSI25 JFS3-5), Hefei Reliance Memory(ISSCC26 31.1, VLSI26 C21.4), Elemem(ISSCC26 13.1).</li>
+</ul>
+</section>
+</main>
+<footer>2026-12-17 작성 · 학회 프로그램과 공개 보도 기반 조사 · 수치는 출처 표기값</footer>
+<script>
+document.querySelectorAll('.filter').forEach(function(inp){
+  var table = inp.nextElementSibling.querySelector('tbody');
+  inp.addEventListener('input', function(){
+    var q = inp.value.toLowerCase();
+    table.querySelectorAll('tr').forEach(function(tr){
+      tr.style.display = tr.textContent.toLowerCase().indexOf(q) > -1 ? '' : 'none';
+    });
+  });
+});
+</script>
+</body>
+</html>
