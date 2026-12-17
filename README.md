@@ -10,6 +10,39 @@
 
 ---
 
+## v2 보강 (2026-12-17 무료 자료로 보강)
+
+논문별 상세(셀 종류, 공정, 정밀도, 핵심 기법, 측정 조건, DOI)는 HTML판에 정리했다: https://danielmcpark.github.io/pim-cim-startup-research/
+
+- **보강에 쓴 자료:** IEEE 초록(Semantic Scholar·OpenAlex), 학회 프레스킷과 프로그램 초록, JSSC 후속 논문, 저자 공개 원문(Samsung SAIT 37.3), 회사 블로그·포스터
+- **v1 대비 정정**
+  - ISSCC26 VoxCAD는 7.2다(7.3 아님).
+  - ISSCC26 31.1과 30.7은 CIM이 아니라 근접 메모리 연산(PNM)이다.
+  - ISSCC26 18.3은 DRAM 기반 LUT-CIM이다.
+  - VLSI26 C8.1(TSMC 2nm)은 INT 포맷만 확인된다(FP 아님).
+  - VLSI25 T2-2는 NUS·SHINE·Marvell 공동 연구이고, 구조는 전기광학 LNOI 변조기다.
+- **새로 추가한 논문**
+  - ISSCC26 7.8: 완전 아날로그 RRAM 비전 SoC. SUSTech, Pixelcore, Hefei Reliance Memory. MAC 8,791 TOPS/W
+  - ISSCC26 36.6: BCI용 CIM
+  - VLSI25 C1-4: POSTECH 8K-spin Ising
+  - VLSI25 T4-5: Fudan VCMA-MRAM 저장소 컴퓨팅
+- **FP CIM의 핵심 난제는 정렬 손실이다.** 해법이 논문마다 다르다.
+  - 방송 정렬: ISSCC25 14.3
+  - 사후 정렬: 14.4
+  - 벡터 단위 사전 정렬: 14.5
+  - 지수·가수 공동 정렬, 손실 3.97배 감소: VLSI26 C8.3
+  - 이상치 분리 이중 지수 정렬: C8.5
+- **수치 비교 시 주의**
+  - **최고 효율과 최고 밀도는 서로 다른 전압에서 잰 값이다.** 예: TSMC 0.5V 대 1.1V, Intel 0.4V 대 1.1V
+  - **매크로 값과 시스템 값은 최대 3배 차이 난다.** 예: Samsung SAIT 37.3은 크로스바 59.8 TOPS/W, 시스템 20 TOPS/W다.
+  - **30.8의 444 TOPS/W는 SNN 1-bit 기준이다.** 같은 칩의 CNN 8-bit는 62.84 TOPS/W다.
+- **회사와 학계 연결**
+  - Hefei Reliance Memory(RRAM)가 3편에 참여했다(ISSCC26 7.8, 31.1, VLSI26 C21.4).
+  - 그 밖의 공저사: Weebit Nano(VLSI25 JFS3-5), Elemem·ByteDance·Huawei(ISSCC26 13.1), Xiaomi(30.1), Xi'an UniIC(30.7)
+- **Samsung·SK hynix:** 4개 행사 모두 DRAM-PIM 논문이 없다(프로그램 전체 확인). 예외는 SK hynix FTJ 아날로그 CIM 셀(VLSI25 TFS1-4)과 Samsung SAIT MRAM CIM 프로세서(ISSCC25 37.3)다.
+
+---
+
 ## 1. 핵심 요약
 
 1. **학회의 중심 문제는 바뀌었다.**
